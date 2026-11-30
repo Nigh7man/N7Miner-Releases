@@ -64,6 +64,12 @@ nvidia-driver-update 610.43.03
 
 [Инструкция CMP на русском](CMP-HIVEOS.md) · [English CMP guide](CMP-HIVEOS.en.md)
 
+## Web UI и N7 Connect (0.1.142)
+
+Добавьте нужные флаги в **Flight Sheet → Extra config arguments**: `--webui-lan` для панели из доверенной локальной сети или `--remote` для мониторинга через Telegram. Можно включать их одновременно. Для привязки в Telegram используйте ссылку из Web UI или команду `n7miner --remote-link` из каталога работающего майнера под тем же системным пользователем.
+
+[Web UI](WEBUI.md) · [N7 Connect](N7-CONNECT.md)
+
 ## Настройка Flight Sheet
 
 1. Добавьте **PRL-кошелёк** в HiveOS.
@@ -93,7 +99,7 @@ nvidia-driver-update 610.43.03
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/n7miner-0.1.141_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []
@@ -122,7 +128,7 @@ nvidia-driver-update 610.43.03
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/n7miner-0.1.141_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []
@@ -151,7 +157,7 @@ nvidia-driver-update 610.43.03
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/n7miner-0.1.141_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []

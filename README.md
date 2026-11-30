@@ -6,23 +6,25 @@ N7Miner — майнер PearlHash для видеокарт NVIDIA и AMD. Ра
 
 **Windows x64 · Linux x64 · HiveOS · Комиссия разработчика 1%**
 
-## Что изменилось в 0.1.141
+## Что изменилось в 0.1.142
 
-- **AutoOC:** исправления ошибок.
+- **Web UI:** встроенный веб-интерфейс для мониторинга майнера.
+- **N7 Connect:** удалённый мониторинг через Telegram, общая сводка My Farm и просмотр отдельных ригов.
+- Улучшения энергоэффективности и стабильности.
 
 ## Скачать
 
 | Система | Архив |
 | --- | --- |
-| Windows x64 | [N7Miner 0.1.141 для Windows](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/N7Miner-v0.1.141-universal-windows-x64.zip) |
-| Linux x64 | [N7Miner 0.1.141 для Linux](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/N7Miner-v0.1.141-universal-linux-x64.tar.gz) |
-| HiveOS | [N7Miner 0.1.141 для HiveOS](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/n7miner-0.1.141_universal_hive_x64.tar.gz) |
+| Windows x64 | [N7Miner 0.1.142 для Windows](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/N7Miner-v0.1.142-universal-windows-x64.zip) |
+| Linux x64 | [N7Miner 0.1.142 для Linux](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/N7Miner-v0.1.142-universal-linux-x64.tar.gz) |
+| HiveOS | [N7Miner 0.1.142 для HiveOS](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz) |
 
 [Все релизы](https://github.com/Nigh7man/N7Miner-Releases/releases) · [Последний опубликованный релиз](https://github.com/Nigh7man/N7Miner-Releases/releases/latest)
 
 **Новости и обновления:** [Telegram-канал N7Miner](https://t.me/N7Miner).
 
-Проверяйте архивы по файлу [SHA256SUMS.txt](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/SHA256SUMS.txt).
+Проверяйте архивы по файлу [SHA256SUMS.txt](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/SHA256SUMS.txt).
 
 # Что умеет N7Miner
 
@@ -37,6 +39,24 @@ N7Miner — майнер PearlHash для видеокарт NVIDIA и AMD. Ра
 - **Мониторинг:** TUI и консоль с хэшрейтом, температурами, потреблением, эффективностью и статистикой шар по GPU; столбцы `A`, `OFFSET` и `PS`. Доступен локальный read-only API.
 - **Стабильность и диагностика:** watchdog, проверка запуска и соединения, журнал событий.
 - **CMP unlock для HiveOS:** экспериментальная проверка совместимости, разблокировка поддерживаемых CMP и возврат драйвера в исходное состояние. [Инструкция](docs/CMP-HIVEOS.md).
+
+## Web UI и N7 Connect
+
+**Локальная панель:** добавьте `--webui` к обычной команде запуска. Откройте [http://127.0.0.1:21550/ui/](http://127.0.0.1:21550/ui/) на компьютере с майнером. Для доступа из доверенной локальной сети предусмотрен отдельный флаг `--webui-lan`. [Инструкция Web UI](docs/WEBUI.md).
+
+**Удалённый мониторинг:** добавьте `--remote`, откройте окно привязки клавишей **L** в TUI и отсканируйте QR. В [@N7MinerConnectBot](https://t.me/N7MinerConnectBot) можно просматривать общую сводку My Farm и отдельные риги. Доступ только на чтение; открывать входящие порты в интернете не нужно. [Инструкция N7 Connect](docs/N7-CONNECT.md).
+
+### Web UI — панель майнера
+
+![Встроенная веб-панель N7Miner](docs/images/n7miner-webui-demo.png)
+
+*Демонстрационные данные: графики, статистика шар, активный пул и телеметрия GPU.*
+
+### N7 Connect — My Farm в Telegram
+
+![Мобильная сводка N7 Connect My Farm](docs/images/n7-connect-my-farm-demo.png)
+
+*Демонстрация My Farm.*
 
 ## Power Save
 
@@ -100,7 +120,7 @@ n7miner.exe -a pearlhash -o prl-ru.kryptex.network:7048 -u YOUR_WALLET -w rig01 
 
 ## Хэшрейт на проверенных картах
 
-Замеры N7Miner 0.1.138 от 15.11.2026 (не новые измерения версии 0.1.140):
+Замеры N7Miner 0.1.138 от 15.11.2026 (не новые измерения версии 0.1.142):
 
 | Видеокарта | Хэшрейт | Потребление GPU |
 | --- | ---: | ---: |
@@ -120,9 +140,9 @@ n7miner.exe -a pearlhash -o prl-ru.kryptex.network:7048 -u YOUR_WALLET -w rig01 
 
 Сверьте SHA-256 скачанного архива с `SHA256SUMS.txt` из релиза. Команды для проверки (подставьте имя скачанного файла):
 
-**Windows:** `Get-FileHash .\N7Miner-v0.1.141-universal-windows-x64.zip -Algorithm SHA256`
+**Windows:** `Get-FileHash .\N7Miner-v0.1.142-universal-windows-x64.zip -Algorithm SHA256`
 
-**Linux:** `sha256sum N7Miner-v0.1.141-universal-linux-x64.tar.gz`
+**Linux:** `sha256sum N7Miner-v0.1.142-universal-linux-x64.tar.gz`
 
 Если майнер работает неправильно, [создайте Issue на GitHub](https://github.com/Nigh7man/N7Miner-Releases/issues) или напишите в комментариях [Telegram-канала N7Miner](https://t.me/N7Miner). Укажите версию майнера, модель GPU, драйвер, пул и приложите нужный фрагмент лога. Не публикуйте пароли и приватные ключи.
 

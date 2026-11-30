@@ -6,23 +6,25 @@ N7Miner mines PearlHash on NVIDIA and AMD GPUs. It runs on Windows, Linux and Hi
 
 **Windows x64 · Linux x64 · HiveOS · Developer fee: 1%**
 
-## What's new in 0.1.141
+## What's new in 0.1.142
 
-- **AutoOC:** bug fixes.
+- **Web UI:** built-in web interface for miner monitoring.
+- **N7 Connect:** remote monitoring via Telegram, a My Farm overview and individual rig dashboards.
+- Power-efficiency and stability improvements.
 
 ## Download
 
 | Platform | Package |
 | --- | --- |
-| Windows x64 | [N7Miner 0.1.141 for Windows](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/N7Miner-v0.1.141-universal-windows-x64.zip) |
-| Linux x64 | [N7Miner 0.1.141 for Linux](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/N7Miner-v0.1.141-universal-linux-x64.tar.gz) |
-| HiveOS | [N7Miner 0.1.141 for HiveOS](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/n7miner-0.1.141_universal_hive_x64.tar.gz) |
+| Windows x64 | [N7Miner 0.1.142 for Windows](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/N7Miner-v0.1.142-universal-windows-x64.zip) |
+| Linux x64 | [N7Miner 0.1.142 for Linux](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/N7Miner-v0.1.142-universal-linux-x64.tar.gz) |
+| HiveOS | [N7Miner 0.1.142 for HiveOS](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz) |
 
 [All releases](https://github.com/Nigh7man/N7Miner-Releases/releases) · [Latest published release](https://github.com/Nigh7man/N7Miner-Releases/releases/latest)
 
 **News and updates:** [N7Miner Telegram channel](https://t.me/N7Miner).
 
-Verify each archive with [SHA256SUMS.txt](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/SHA256SUMS.txt).
+Verify each archive with [SHA256SUMS.txt](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/SHA256SUMS.txt).
 
 # Features
 
@@ -37,6 +39,24 @@ Verify each archive with [SHA256SUMS.txt](https://github.com/Nigh7man/N7Miner-Re
 - **Monitoring:** interactive TUI, scrolling console, per-GPU hashrate, temperature, power, efficiency and share statistics; `A`, `OFFSET` and `PS` columns. Read-only local status API.
 - **Reliability and diagnostics:** watchdog, startup/network checks and event logs.
 - **HiveOS CMP unlock:** experimental compatibility checks, compute unlock for supported CMP cards and stock driver restore. [Guide](docs/CMP-HIVEOS.en.md).
+
+## Web UI and N7 Connect
+
+**Local dashboard:** add `--webui` to your normal miner command. Open [http://127.0.0.1:21550/ui/](http://127.0.0.1:21550/ui/) on the miner computer. Use the separate `--webui-lan` option for access from a trusted local network. [Web UI guide](docs/WEBUI.en.md).
+
+**Remote monitoring:** add `--remote`, press **L** in the TUI to open pairing, then scan the QR code. [@N7MinerConnectBot](https://t.me/N7MinerConnectBot) provides the My Farm overview and individual rig dashboards. Access is read-only and does not require opening inbound internet ports. [N7 Connect guide](docs/N7-CONNECT.en.md).
+
+### Web UI — miner dashboard
+
+![N7Miner embedded web dashboard](docs/images/n7miner-webui-demo.png)
+
+*Demo data: charts, share statistics, active pool and GPU telemetry.*
+
+### N7 Connect — My Farm in Telegram
+
+![N7 Connect My Farm mobile dashboard](docs/images/n7-connect-my-farm-demo.png)
+
+*My Farm demo.*
 
 ## Power Save
 
@@ -100,7 +120,7 @@ See the [command-line reference](docs/CLI.md) for the full set of options, clock
 
 ## Tested GPUs and hashrates
 
-Measurements from v0.1.138 test builds, November 15, 2026 (not new v0.1.140 measurements):
+Measurements from v0.1.138 test builds, November 15, 2026 (not new v0.1.142 measurements):
 
 | GPU | Hashrate | GPU power |
 | --- | ---: | ---: |
@@ -120,9 +140,9 @@ Measurements from v0.1.138 test builds, November 15, 2026 (not new v0.1.140 meas
 
 Compare the downloaded archive's SHA-256 with `SHA256SUMS.txt` in the matching release. Replace the placeholder with the filename you downloaded:
 
-**Windows:** `Get-FileHash .\N7Miner-v0.1.141-universal-windows-x64.zip -Algorithm SHA256`
+**Windows:** `Get-FileHash .\N7Miner-v0.1.142-universal-windows-x64.zip -Algorithm SHA256`
 
-**Linux:** `sha256sum N7Miner-v0.1.141-universal-linux-x64.tar.gz`
+**Linux:** `sha256sum N7Miner-v0.1.142-universal-linux-x64.tar.gz`
 
 Having trouble? [Open an issue on GitHub](https://github.com/Nigh7man/N7Miner-Releases/issues) or leave a comment in the [N7Miner Telegram channel](https://t.me/N7Miner). Include your miner version, GPU model, driver, pool and relevant log output. Don't post passwords or private keys.
 

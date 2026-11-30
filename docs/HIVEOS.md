@@ -60,6 +60,12 @@ Under **Flight Sheet → Extra config arguments**, start with `--cmp check`. Use
 
 [English CMP guide](CMP-HIVEOS.en.md) · [Инструкция CMP на русском](CMP-HIVEOS.md)
 
+## Web UI and N7 Connect (v0.1.142)
+
+Add the desired flags to **Flight Sheet → Extra config arguments**: `--webui-lan` for dashboard access from a trusted LAN or `--remote` for Telegram monitoring. They may be enabled together. To pair, use the Web UI pairing link or run `n7miner --remote-link` from the running miner's directory as the same system user.
+
+[Web UI](WEBUI.en.md) · [N7 Connect](N7-CONNECT.en.md)
+
 ## Flight Sheet
 
 1. Add your **PRL wallet** in HiveOS.
@@ -89,7 +95,7 @@ The miner is downloaded directly from the official N7Miner GitHub Release.
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/n7miner-0.1.141_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []
@@ -118,7 +124,7 @@ The miner is downloaded directly from the official N7Miner GitHub Release.
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/n7miner-0.1.141_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []
@@ -147,7 +153,7 @@ The miner is downloaded directly from the official N7Miner GitHub Release.
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.141/n7miner-0.1.141_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []

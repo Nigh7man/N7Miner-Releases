@@ -1,6 +1,6 @@
-# N7Miner 0.1.141 — Command Line Reference
+# N7Miner 0.1.142 — Command Line Reference
 
-The v0.1.141 production Windows binary passed --version, --help and CPU-only --self-check --ps 1; no GPU mining was run. The Linux CLI was not rechecked for this release.
+The v0.1.142 Windows production binary passed --version, --help and CPU-only --self-check --ps 1, including the new Web UI and N7 Connect flags. The Linux CLI was not separately rechecked.
 
 Windows: `n7miner.exe --help` / `n7miner.exe --version`.
 Linux: `./n7miner --help` / `./n7miner --version`.
@@ -102,6 +102,16 @@ The current TUI/console table uses **`A`** (AutoOC icon), **`OFFSET`** (MHz), **
 | `--api-enable` | Enable read-only status API on localhost, port 21550. |
 | `--api-port 21550` | Choose API port (also enables the API). |
 | `--api-bind 127.0.0.1` | API listen address (localhost by default). |
+| `--webui` | Enable the embedded local read-only Web UI at 127.0.0.1:21550/ui/ (default port). |
+| `--webui-lan` | Enable LAN Web UI on the detected private IPv4 address, HTTP without a password by default. Trusted LAN only. |
+| `--webui-lan IP` | Bind LAN Web UI to a specified private IP; HTTPS by default with TLS configuration. |
+| `--webui-lan-port PORT` | Set the LAN Web UI port (default 21551). |
+| `--webui-lan-http` | Explicitly use HTTP for the LAN Web UI. |
+| `--webui-lan-password` | Opt in to HTTPS LAN password authentication. |
+| `--webui-lan-config DIR` | Set the LAN Web UI certificate/config directory. |
+| `--remote` | Opt in to read-only N7 Connect remote monitoring. |
+| `--remote-link` | Display the active miner's pairing link; use the same system user. |
+| `--remote-reset` | Reset the local N7 Connect identity after stopping the miner. |
 | `--self-check` | Check integrity without starting GPU workers. |
 | `--self-check-network` | Check production network services without GPU workers. |
 | `--no-submit` | Search without submitting shares. |
@@ -115,6 +125,8 @@ n7miner.exe -a pearlhash -o prl-ru.kryptex.network:7048 -u YOUR_WALLET -w rig01 
 ```
 
 With API enabled, the local endpoint is `http://127.0.0.1:21550/api/v1/status`. Non-loopback API binds expose miner information without authentication.
+
+[Web UI guide](WEBUI.en.md) · [N7 Connect guide](N7-CONNECT.en.md)
 
 ## HiveOS CMP wrapper (separate from native miner options)
 
