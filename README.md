@@ -2,29 +2,30 @@
 
 **[Русский](README.md) · [English](README.en.md)**
 
-N7Miner — майнер PearlHash для видеокарт NVIDIA и AMD. Работает на Windows, Linux и HiveOS. Можно запустить одну карту, целую ферму или вместе использовать NVIDIA и AMD.
+N7Miner — майнер PearlHash и Quantus (QTC) для видеокарт NVIDIA и AMD. Работает на Windows, Linux и HiveOS. Можно запустить одну карту, целую ферму или вместе использовать NVIDIA и AMD.
 
-**Windows x64 · Linux x64 · HiveOS · Комиссия разработчика 1%**
+**Windows x64 · Linux x64 · HiveOS · SimpleMining · Комиссия разработчика 1%**
 
-## Что изменилось в 0.1.142
+## Что изменилось в 0.1.143
 
-- **Web UI:** встроенный веб-интерфейс для мониторинга майнера.
-- **N7 Connect:** удалённый мониторинг через Telegram, общая сводка My Farm и просмотр отдельных ригов.
-- Улучшения энергоэффективности и стабильности.
+- Добавлен алгоритм **Quantus (QTC)**.
+- Небольшие оптимизации PearlHash.
+- Исправления ошибок.
 
 ## Скачать
 
 | Система | Архив |
 | --- | --- |
-| Windows x64 | [N7Miner 0.1.142 для Windows](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/N7Miner-v0.1.142-universal-windows-x64.zip) |
-| Linux x64 | [N7Miner 0.1.142 для Linux](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/N7Miner-v0.1.142-universal-linux-x64.tar.gz) |
-| HiveOS | [N7Miner 0.1.142 для HiveOS](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz) |
+| Windows x64 | [N7Miner 0.1.143 для Windows](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/N7Miner-v0.1.143-universal-windows-x64.zip) |
+| Linux x64 | [N7Miner 0.1.143 для Linux](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/N7Miner-v0.1.143-universal-linux-x64.tar.gz) |
+| HiveOS | [N7Miner 0.1.143 для HiveOS](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz) |
+| SimpleMining | [N7Miner 0.1.143](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/N7Miner-v0.1.143-simplemining-x64.zip) |
 
 [Все релизы](https://github.com/Nigh7man/N7Miner-Releases/releases) · [Последний опубликованный релиз](https://github.com/Nigh7man/N7Miner-Releases/releases/latest)
 
 **Новости и обновления:** [Telegram-канал N7Miner](https://t.me/N7Miner).
 
-Проверяйте архивы по файлу [SHA256SUMS.txt](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/SHA256SUMS.txt).
+Проверяйте архивы по файлу [SHA256SUMS.txt](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/SHA256SUMS.txt).
 
 # Что умеет N7Miner
 
@@ -98,6 +99,8 @@ n7miner --notui --log-interval 180
 
 В архиве Windows есть готовые BAT-файлы для Kryptex, HeroMiners и LuckyPool: start-kryptex.bat, start-herominers.bat и start-luckypool.bat. Для запуска замените адрес кошелька.
 
+Для Quantus используйте отдельные BAT-файлы `start-quantus-kryptex.bat`, `start-quantus-herominers.bat` или `start-quantus-luckypool.bat` и укажите кошелёк QTC.
+
 Распакуйте архив, откройте BAT-файл своего пула и укажите адрес кошелька. Можно запустить и вручную:
 
 ~~~bat
@@ -112,6 +115,16 @@ n7miner.exe -a pearlhash -o prl-ru.kryptex.network:7048 -u YOUR_WALLET -w rig01 
 n7miner.exe -a pearlhash -o prl-ru.kryptex.network:7048 -u YOUR_WALLET -w rig01 --devices all --amd-devices all
 ~~~
 
+### Quantus (QTC)
+
+Выберите алгоритм `--algo quantus` и используйте кошелёк QTC. Для запуска через Kryptex:
+
+~~~bat
+n7miner.exe -a quantus -o qtc.kryptex.network:7049 -u YOUR_QTC_WALLET -w rig01 -p x -d auto
+~~~
+
+[Инструкция Quantus: пулы, Windows, Linux, HiveOS и SimpleMining](docs/QUANTUS.md).
+
 ### HiveOS
 
 В HiveOS майнер добавляется как Custom Miner. Готовые настройки для нескольких пулов есть в [инструкции по HiveOS](docs/HIVEOS.ru.md).
@@ -120,29 +133,29 @@ n7miner.exe -a pearlhash -o prl-ru.kryptex.network:7048 -u YOUR_WALLET -w rig01 
 
 ## Хэшрейт на проверенных картах
 
-Замеры N7Miner 0.1.138 от 15.11.2026 (не новые измерения версии 0.1.142):
+PearlHash — замеры v0.1.138 от 15.11.2026. Quantus — хэшрейт отдельных GPU по скриншотам v0.1.143 от 08.12.2026; ориентировочные значения.
 
-| Видеокарта | Хэшрейт | Потребление GPU |
-| --- | ---: | ---: |
-| NVIDIA GeForce RTX 5080 | ~263 TH/s | ~266 Вт |
-| NVIDIA GeForce RTX 3080 Ti | ~151–160,1 TH/s | ~253–323 Вт |
-| NVIDIA GeForce RTX 3080 | ~133–135 TH/s | ~247–263 Вт |
-| NVIDIA CMP 90HX | ~106,9 TH/s | ~246 Вт |
-| NVIDIA GeForce RTX 3070 | ~89 TH/s | ~161 Вт |
-| NVIDIA GeForce RTX 3070 Ti Laptop GPU | ~82 TH/s | ~75 Вт |
-| NVIDIA GeForce RTX 3070 Laptop GPU | ~72–75 TH/s | ~82–115 Вт |
-| NVIDIA RTX A3000 Laptop GPU | ~55,3 TH/s | ~119 Вт |
-| AMD Radeon RX 6600 XT | ~11,5 TH/s | ~60 Вт |
-| AMD Radeon RX 6600M | ~9,5 TH/s | ~50 Вт |
-| AMD Radeon RX 5700 XT | ~3,9 TH/s | ~105 Вт |
+| Видеокарта | PearlHash | Quantus | Потребление GPU (PearlHash) |
+| --- | ---: | ---: | ---: |
+| NVIDIA GeForce RTX 5080 | ~263 TH/s | — | ~266 Вт |
+| NVIDIA GeForce RTX 3080 Ti | ~151–160,1 TH/s | — | ~253–323 Вт |
+| NVIDIA GeForce RTX 3080 | ~133–135 TH/s | ~494,70 MH/s | ~247–263 Вт |
+| NVIDIA CMP 90HX | ~106,9 TH/s | — | ~246 Вт |
+| NVIDIA GeForce RTX 3070 | ~89 TH/s | ~378,45 MH/s | ~161 Вт |
+| NVIDIA GeForce RTX 3070 Ti Laptop GPU | ~82 TH/s | ~348,33 MH/s | ~75 Вт |
+| NVIDIA GeForce RTX 3070 Laptop GPU | ~72–75 TH/s | ~321 MH/s | ~82–115 Вт |
+| NVIDIA RTX A3000 Laptop GPU | ~55,3 TH/s | — | ~119 Вт |
+| AMD Radeon RX 6600 XT | ~11,5 TH/s | ~107,61 MH/s | ~60 Вт |
+| AMD Radeon RX 6600M | ~9,5 TH/s | ~76,65 MH/s | ~50 Вт |
+| AMD Radeon RX 5700 XT | ~3,9 TH/s | ~104,15 MH/s | ~105 Вт |
 
 ## Проверка скачанных файлов
 
 Сверьте SHA-256 скачанного архива с `SHA256SUMS.txt` из релиза. Команды для проверки (подставьте имя скачанного файла):
 
-**Windows:** `Get-FileHash .\N7Miner-v0.1.142-universal-windows-x64.zip -Algorithm SHA256`
+**Windows:** `Get-FileHash .\N7Miner-v0.1.143-universal-windows-x64.zip -Algorithm SHA256`
 
-**Linux:** `sha256sum N7Miner-v0.1.142-universal-linux-x64.tar.gz`
+**Linux:** `sha256sum N7Miner-v0.1.143-universal-linux-x64.tar.gz`
 
 Если майнер работает неправильно, [создайте Issue на GitHub](https://github.com/Nigh7man/N7Miner-Releases/issues) или напишите в комментариях [Telegram-канала N7Miner](https://t.me/N7Miner). Укажите версию майнера, модель GPU, драйвер, пул и приложите нужный фрагмент лога. Не публикуйте пароли и приватные ключи.
 

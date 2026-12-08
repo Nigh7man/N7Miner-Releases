@@ -2,29 +2,30 @@
 
 **[Русский](README.md) · [English](README.en.md)**
 
-N7Miner mines PearlHash on NVIDIA and AMD GPUs. It runs on Windows, Linux and HiveOS, whether you have a single card, a multi-GPU rig or a mix of NVIDIA and AMD.
+N7Miner mines PearlHash (PRL) and Quantus (QTC) on NVIDIA and AMD GPUs. It runs on Windows, Linux and HiveOS, whether you have a single card, a multi-GPU rig or a mix of NVIDIA and AMD.
 
-**Windows x64 · Linux x64 · HiveOS · Developer fee: 1%**
+**Windows x64 · Linux x64 · HiveOS · SimpleMining · Developer fee: 1%**
 
-## What's new in 0.1.142
+## What's new in 0.1.143
 
-- **Web UI:** built-in web interface for miner monitoring.
-- **N7 Connect:** remote monitoring via Telegram, a My Farm overview and individual rig dashboards.
-- Power-efficiency and stability improvements.
+- Added **Quantus (QTC)** mining.
+- Minor PearlHash optimizations.
+- Bug fixes.
 
 ## Download
 
 | Platform | Package |
 | --- | --- |
-| Windows x64 | [N7Miner 0.1.142 for Windows](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/N7Miner-v0.1.142-universal-windows-x64.zip) |
-| Linux x64 | [N7Miner 0.1.142 for Linux](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/N7Miner-v0.1.142-universal-linux-x64.tar.gz) |
-| HiveOS | [N7Miner 0.1.142 for HiveOS](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz) |
+| Windows x64 | [N7Miner 0.1.143 for Windows](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/N7Miner-v0.1.143-universal-windows-x64.zip) |
+| Linux x64 | [N7Miner 0.1.143 for Linux](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/N7Miner-v0.1.143-universal-linux-x64.tar.gz) |
+| HiveOS | [N7Miner 0.1.143 for HiveOS](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz) |
+| SimpleMining | [N7Miner 0.1.143](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/N7Miner-v0.1.143-simplemining-x64.zip) |
 
 [All releases](https://github.com/Nigh7man/N7Miner-Releases/releases) · [Latest published release](https://github.com/Nigh7man/N7Miner-Releases/releases/latest)
 
 **News and updates:** [N7Miner Telegram channel](https://t.me/N7Miner).
 
-Verify each archive with [SHA256SUMS.txt](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/SHA256SUMS.txt).
+Verify each archive with [SHA256SUMS.txt](https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/SHA256SUMS.txt).
 
 # Features
 
@@ -98,6 +99,8 @@ n7miner --notui --log-interval 180
 
 The Windows archive includes pool starter BAT files for Kryptex, HeroMiners and LuckyPool: start-kryptex.bat, start-herominers.bat and start-luckypool.bat. Replace the wallet placeholder before running.
 
+For Quantus, select `start-quantus-kryptex.bat`, `start-quantus-herominers.bat` or `start-quantus-luckypool.bat` and enter your QTC wallet.
+
 Extract the ZIP, open the BAT file for your pool and enter your wallet address. Or run the miner yourself:
 
 ~~~bat
@@ -112,6 +115,16 @@ For a mixed NVIDIA + AMD rig:
 n7miner.exe -a pearlhash -o prl-ru.kryptex.network:7048 -u YOUR_WALLET -w rig01 --devices all --amd-devices all
 ~~~
 
+### Quantus (QTC)
+
+Select `--algo quantus` and use a QTC wallet. Example for Kryptex:
+
+~~~bat
+n7miner.exe -a quantus -o qtc.kryptex.network:7049 -u YOUR_QTC_WALLET -w rig01 -p x -d auto
+~~~
+
+[Quantus guide: pools, Windows, Linux, HiveOS and SimpleMining](docs/QUANTUS.en.md).
+
 ### HiveOS
 
 Use the HiveOS Custom Miner package. Ready-to-import pool settings are in the [HiveOS setup guide](docs/HIVEOS.md).
@@ -120,29 +133,29 @@ See the [command-line reference](docs/CLI.md) for the full set of options, clock
 
 ## Tested GPUs and hashrates
 
-Measurements from v0.1.138 test builds, November 15, 2026 (not new v0.1.142 measurements):
+PearlHash: v0.1.138 measurements from November 15, 2026. Quantus: approximate per-GPU hashrates from v0.1.143 screenshots, December 8, 2026.
 
-| GPU | Hashrate | GPU power |
-| --- | ---: | ---: |
-| NVIDIA GeForce RTX 5080 | ~263 TH/s | ~266 W |
-| NVIDIA GeForce RTX 3080 Ti | ~151–160.1 TH/s | ~253–323 W |
-| NVIDIA GeForce RTX 3080 | ~133–135 TH/s | ~247–263 W |
-| NVIDIA CMP 90HX | ~106.9 TH/s | ~246 W |
-| NVIDIA GeForce RTX 3070 | ~89 TH/s | ~161 W |
-| NVIDIA GeForce RTX 3070 Ti Laptop GPU | ~82 TH/s | ~75 W |
-| NVIDIA GeForce RTX 3070 Laptop GPU | ~72–75 TH/s | ~82–115 W |
-| NVIDIA RTX A3000 Laptop GPU | ~55.3 TH/s | ~119 W |
-| AMD Radeon RX 6600 XT | ~11.5 TH/s | ~60 W |
-| AMD Radeon RX 6600M | ~9.5 TH/s | ~50 W |
-| AMD Radeon RX 5700 XT | ~3.9 TH/s | ~105 W |
+| GPU | PearlHash | Quantus | GPU power (PearlHash) |
+| --- | ---: | ---: | ---: |
+| NVIDIA GeForce RTX 5080 | ~263 TH/s | — | ~266 W |
+| NVIDIA GeForce RTX 3080 Ti | ~151–160.1 TH/s | — | ~253–323 W |
+| NVIDIA GeForce RTX 3080 | ~133–135 TH/s | ~494.70 MH/s | ~247–263 W |
+| NVIDIA CMP 90HX | ~106.9 TH/s | — | ~246 W |
+| NVIDIA GeForce RTX 3070 | ~89 TH/s | ~378.45 MH/s | ~161 W |
+| NVIDIA GeForce RTX 3070 Ti Laptop GPU | ~82 TH/s | ~348.33 MH/s | ~75 W |
+| NVIDIA GeForce RTX 3070 Laptop GPU | ~72–75 TH/s | ~321 MH/s | ~82–115 W |
+| NVIDIA RTX A3000 Laptop GPU | ~55.3 TH/s | — | ~119 W |
+| AMD Radeon RX 6600 XT | ~11.5 TH/s | ~107.61 MH/s | ~60 W |
+| AMD Radeon RX 6600M | ~9.5 TH/s | ~76.65 MH/s | ~50 W |
+| AMD Radeon RX 5700 XT | ~3.9 TH/s | ~104.15 MH/s | ~105 W |
 
 ## Verify your download
 
 Compare the downloaded archive's SHA-256 with `SHA256SUMS.txt` in the matching release. Replace the placeholder with the filename you downloaded:
 
-**Windows:** `Get-FileHash .\N7Miner-v0.1.142-universal-windows-x64.zip -Algorithm SHA256`
+**Windows:** `Get-FileHash .\N7Miner-v0.1.143-universal-windows-x64.zip -Algorithm SHA256`
 
-**Linux:** `sha256sum N7Miner-v0.1.142-universal-linux-x64.tar.gz`
+**Linux:** `sha256sum N7Miner-v0.1.143-universal-linux-x64.tar.gz`
 
 Having trouble? [Open an issue on GitHub](https://github.com/Nigh7man/N7Miner-Releases/issues) or leave a comment in the [N7Miner Telegram channel](https://t.me/N7Miner). Include your miner version, GPU model, driver, pool and relevant log output. Don't post passwords or private keys.
 

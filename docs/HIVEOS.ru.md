@@ -99,7 +99,7 @@ nvidia-driver-update 610.43.03
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []
@@ -128,7 +128,7 @@ nvidia-driver-update 610.43.03
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []
@@ -157,7 +157,7 @@ nvidia-driver-update 610.43.03
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []
@@ -169,3 +169,94 @@ nvidia-driver-update 610.43.03
 ---
 
 [← К N7Miner](../README.md)
+
+## Quantus (QTC)
+
+Добавьте кошелёк QTC и импортируйте конфигурацию нужного пула. В поле Hash algorithm должно быть `quantus`. Используйте TCP; кошелёк PRL для Quantus не подходит. [Подробнее](QUANTUS.md).
+
+#### Kryptex (QTC)
+
+```json
+{
+  "name": "N7Miner QTC - Kryptex",
+  "isFavorite": false,
+  "items": [
+    {
+      "coin": "QTC",
+      "pool_ssl": false,
+      "wal_id": 0,
+      "dpool_ssl": false,
+      "miner": "custom",
+      "miner_alt": "n7miner",
+      "miner_config": {
+        "url": "qtc.kryptex.network:7049",
+        "algo": "quantus",
+        "pass": "x",
+        "miner": "n7miner",
+        "template": "%WAL%.%WORKER_NAME%",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
+        "user_config": ""
+      },
+      "pool_geo": []
+    }
+  ]
+}
+```
+
+#### HeroMiners (QTC)
+
+```json
+{
+  "name": "N7Miner QTC - HeroMiners",
+  "isFavorite": false,
+  "items": [
+    {
+      "coin": "QTC",
+      "pool_ssl": false,
+      "wal_id": 0,
+      "dpool_ssl": false,
+      "miner": "custom",
+      "miner_alt": "n7miner",
+      "miner_config": {
+        "url": "de.quantus.herominers.com:1155",
+        "algo": "quantus",
+        "pass": "x",
+        "miner": "n7miner",
+        "template": "%WAL%.%WORKER_NAME%",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
+        "user_config": ""
+      },
+      "pool_geo": []
+    }
+  ]
+}
+```
+
+#### LuckyPool (QTC)
+
+```json
+{
+  "name": "N7Miner QTC - LuckyPool",
+  "isFavorite": false,
+  "items": [
+    {
+      "coin": "QTC",
+      "pool_ssl": false,
+      "wal_id": 0,
+      "dpool_ssl": false,
+      "miner": "custom",
+      "miner_alt": "n7miner",
+      "miner_config": {
+        "url": "eu.lproute.com:5660",
+        "algo": "quantus",
+        "pass": "x",
+        "miner": "n7miner",
+        "template": "%WAL%.%WORKER_NAME%",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
+        "user_config": ""
+      },
+      "pool_geo": []
+    }
+  ]
+}
+```

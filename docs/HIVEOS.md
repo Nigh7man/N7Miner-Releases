@@ -95,7 +95,7 @@ The miner is downloaded directly from the official N7Miner GitHub Release.
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []
@@ -124,7 +124,7 @@ The miner is downloaded directly from the official N7Miner GitHub Release.
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []
@@ -153,7 +153,7 @@ The miner is downloaded directly from the official N7Miner GitHub Release.
         "pass": "x",
         "miner": "n7miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.142/n7miner-0.1.142_universal_hive_x64.tar.gz",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
         "user_config": ""
       },
       "pool_geo": []
@@ -165,3 +165,94 @@ The miner is downloaded directly from the official N7Miner GitHub Release.
 ---
 
 [← Back to N7Miner](../README.md)
+
+## Quantus (QTC)
+
+Add a QTC wallet and import the configuration for your pool. Set Hash algorithm to `quantus`. Use TCP and a QTC wallet, not a PRL wallet. [Quantus guide](QUANTUS.en.md).
+
+#### Kryptex (QTC)
+
+```json
+{
+  "name": "N7Miner QTC - Kryptex",
+  "isFavorite": false,
+  "items": [
+    {
+      "coin": "QTC",
+      "pool_ssl": false,
+      "wal_id": 0,
+      "dpool_ssl": false,
+      "miner": "custom",
+      "miner_alt": "n7miner",
+      "miner_config": {
+        "url": "qtc.kryptex.network:7049",
+        "algo": "quantus",
+        "pass": "x",
+        "miner": "n7miner",
+        "template": "%WAL%.%WORKER_NAME%",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
+        "user_config": ""
+      },
+      "pool_geo": []
+    }
+  ]
+}
+```
+
+#### HeroMiners (QTC)
+
+```json
+{
+  "name": "N7Miner QTC - HeroMiners",
+  "isFavorite": false,
+  "items": [
+    {
+      "coin": "QTC",
+      "pool_ssl": false,
+      "wal_id": 0,
+      "dpool_ssl": false,
+      "miner": "custom",
+      "miner_alt": "n7miner",
+      "miner_config": {
+        "url": "de.quantus.herominers.com:1155",
+        "algo": "quantus",
+        "pass": "x",
+        "miner": "n7miner",
+        "template": "%WAL%.%WORKER_NAME%",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
+        "user_config": ""
+      },
+      "pool_geo": []
+    }
+  ]
+}
+```
+
+#### LuckyPool (QTC)
+
+```json
+{
+  "name": "N7Miner QTC - LuckyPool",
+  "isFavorite": false,
+  "items": [
+    {
+      "coin": "QTC",
+      "pool_ssl": false,
+      "wal_id": 0,
+      "dpool_ssl": false,
+      "miner": "custom",
+      "miner_alt": "n7miner",
+      "miner_config": {
+        "url": "eu.lproute.com:5660",
+        "algo": "quantus",
+        "pass": "x",
+        "miner": "n7miner",
+        "template": "%WAL%.%WORKER_NAME%",
+        "install_url": "https://github.com/Nigh7man/N7Miner-Releases/releases/download/v0.1.143/n7miner-0.1.143_universal_hive_x64.tar.gz",
+        "user_config": ""
+      },
+      "pool_geo": []
+    }
+  ]
+}
+```

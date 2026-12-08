@@ -1,6 +1,6 @@
-# N7Miner 0.1.142 — Command Line Reference
+# N7Miner 0.1.143 — Command Line Reference
 
-The v0.1.142 Windows production binary passed --version, --help and CPU-only --self-check --ps 1, including the new Web UI and N7 Connect flags. The Linux CLI was not separately rechecked.
+The release build passed Windows and Linux archive checks, including version, help and startup self-checks without GPU mining.
 
 Windows: `n7miner.exe --help` / `n7miner.exe --version`.
 Linux: `./n7miner --help` / `./n7miner --version`.
@@ -9,7 +9,8 @@ Linux: `./n7miner --help` / `./n7miner --version`.
 
 | Option | Purpose |
 | --- | --- |
-| `-a pearlhash` / `--algo pearlhash` | Select PearlHash (PRL). Quantus needs a compatible user build. |
+| `-a pearlhash` / `--algo pearlhash` | Select PearlHash (PRL). |
+| `-a quantus` / `--algo quantus` | Select Quantus (QTC); use a matching QTC wallet and pool. |
 | `-o HOST:PORT` / `--pool HOST:PORT` | Primary pool; comma-separated endpoints for ordered failover. |
 | `-u WALLET` / `--wallet WALLET` | Pool account/wallet. |
 | `-w rig01` / `--worker rig01` | Worker identifier. |
@@ -26,6 +27,8 @@ n7miner.exe -a pearlhash -o prl-ru.kryptex.network:7048 -u YOUR_WALLET -w rig01 
 ```
 
 Replace `YOUR_WALLET` with your own wallet address. To use both vendors, add `--devices all --amd-devices all`; to disable AMD explicitly use `--amd-devices off`.
+
+Quantus example and pool list: [Quantus guide](QUANTUS.en.md). Use TCP for Quantus; the TLS instructions below apply to PearlHash.
 
 ## Secure Stratum connections
 
