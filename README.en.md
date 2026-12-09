@@ -12,20 +12,6 @@ N7Miner mines PearlHash (PRL) and Quantus (QTC) on NVIDIA and AMD GPUs. It runs 
 - Minor PearlHash optimizations.
 - Bug fixes.
 
-## License and reverse engineering restrictions
-
-N7Miner is proprietary software. Refer to the LICENSE.txt included in each released archive for the terms applicable to that version.
-
-**Updated notice for subsequent builds.**
-
-Without prior written authorization from the applicable rights holder, you may not modify, patch, decompile, disassemble, reverse engineer, extract, decrypt, reconstruct, redistribute, or reuse N7Miner's proprietary software, GPU kernels, or protected computational assets, except where expressly permitted by applicable law.
-
-These restrictions apply equally to manual analysis, automated tools, and AI-assisted systems.
-
-Nothing in this notice restricts rights granted under applicable third-party licenses.
-
-Authorized security research, interoperability analysis and legitimate compatibility testing may be conducted within their authorized or lawful scope.
-
 ## Download
 
 | Platform | Package |
@@ -174,3 +160,17 @@ Compare the downloaded archive's SHA-256 with `SHA256SUMS.txt` in the matching r
 Having trouble? [Open an issue on GitHub](https://github.com/Nigh7man/N7Miner-Releases/issues) or leave a comment in the [N7Miner Telegram channel](https://t.me/N7Miner). Include your miner version, GPU model, driver, pool and relevant log output. Don't post passwords or private keys.
 
 N7Miner is provided "as is", without any warranties.
+
+## License and reverse engineering restrictions
+
+N7Miner is proprietary software. Refer to the LICENSE.txt included in each released archive for the terms applicable to that version.
+
+**Updated notice for subsequent builds.**
+
+Without prior written authorization from the applicable rights holder, you may not modify, patch, decompile, disassemble, reverse engineer, extract, decrypt, reconstruct, redistribute, or reuse N7Miner's proprietary software, GPU kernels, or protected computational assets, except where expressly permitted by applicable law.
+
+These restrictions apply equally to manual analysis, automated tools, and AI-assisted systems.
+
+Nothing in this notice restricts rights granted under applicable third-party licenses.
+
+Authorized security research, interoperability analysis and legitimate compatibility testing may be conducted within their authorized or lawful scope.
