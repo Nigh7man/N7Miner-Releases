@@ -2,6 +2,8 @@
 
 **[Русский](README.md) · [English](README.en.md)**
 
+**Official website:** [nigh7man.ru](https://nigh7man.ru/) · [GPU benchmarks](https://nigh7man.ru/benchmarks/) · [Download](https://nigh7man.ru/download/)
+
 N7Miner mines PearlHash (PRL) and Quantus (QTC) on NVIDIA and AMD GPUs. It runs on Windows, Linux and HiveOS, whether you have a single card, a multi-GPU rig or a mix of NVIDIA and AMD.
 
 **Windows x64 · Linux x64 · HiveOS · SimpleMining · Developer fee: 1%**
