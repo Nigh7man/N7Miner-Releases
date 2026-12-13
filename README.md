@@ -2,6 +2,8 @@
 
 **[Русский](README.md) · [English](README.en.md)**
 
+**Официальный сайт:** [nigh7man.ru](https://nigh7man.ru/ru/) · [Хешрейты GPU](https://nigh7man.ru/ru/benchmarks/) · [Скачать](https://nigh7man.ru/ru/download/)
+
 N7Miner — майнер PearlHash и Quantus (QTC) для видеокарт NVIDIA и AMD. Работает на Windows, Linux и HiveOS. Можно запустить одну карту, целую ферму или вместе использовать NVIDIA и AMD.
 
 **Windows x64 · Linux x64 · HiveOS · SimpleMining · Комиссия разработчика 1%**
